@@ -1,0 +1,9 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+
+# Terraform local files (never commit state or variable files)
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
