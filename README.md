@@ -99,3 +99,7 @@ The idea for this lab came from Adam Stuart's YouTube video on this Virtual WAN 
 ## Tools used
 
 Azure Virtual WAN, Azure VPN Client (OpenVPN), Microsoft Entra ID, Network Security Groups, Log Analytics and KQL, Windows `pktmon`, Wireshark, Terraform export (azurerm 4.80.0).
+
+## License
+
+MIT. See [LICENSE](LICENSE).
