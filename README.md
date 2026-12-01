@@ -100,6 +100,12 @@ The idea for this lab came from Adam Stuart's YouTube video on this Virtual WAN 
 
 Azure Virtual WAN, Azure VPN Client (OpenVPN), Microsoft Entra ID, Network Security Groups, Log Analytics and KQL, Windows `pktmon`, Wireshark, Terraform export (azurerm 4.80.0).
 
+## More labs
+
+- [Azure private batch release lab](https://github.com/miraclekomolafe007/azure-private-batch-release-lab): WireGuard remote access, private endpoint, private DNS and managed identity ([Medium](https://medium.com/@miraclekomolafe007/secure-azure-cloud-network-infrastructure-for-private-access-to-vaccine-batch-release-records-c6b02ef0cc49))
+- [Cloud honeypot with Microsoft Sentinel](https://medium.com/@miraclekomolafe007/cloud-honeypot-tracking-live-global-cyber-attacks-with-microsoft-sentinel-0182aa472d24) (Medium)
+- [Zero-downtime telemedicine network with VRF-Lite and HQoS](https://medium.com/@miraclekomolafe007/beyond-the-ping-a-zero-downtime-telemedicine-network-with-vrf-lite-hqos-ecmp-route-leaking-etc-6dc31dd4eee6) (Medium)
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
